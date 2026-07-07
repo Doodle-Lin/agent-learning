@@ -1,0 +1,6 @@
+{
+  "provider": "openai",
+  "base_url": "https://your-gateway-host/v1",
+  "api_key_env": "SERES_API_KEY",
+  "model": "your-model-name"
+}
